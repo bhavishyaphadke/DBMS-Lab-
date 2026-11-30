@@ -106,3 +106,6 @@ These practical exercises provide hands-on experience with MongoDB and demonstra
 All MongoDB practical files, execution screenshots, CSV exports and JSON files are available here.
 
 [📂 Click here to view complete DBMS Lab Work](https://drive.google.com/drive/folders/14nVQ2QAzLhmfQWJl6yQtFJxLXcpKV1W_?usp=sharing)
+
+^^ Only works with BMSCE mail ID
+
